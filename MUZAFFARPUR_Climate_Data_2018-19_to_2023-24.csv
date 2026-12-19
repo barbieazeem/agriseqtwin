@@ -1,0 +1,21 @@
+Year,Season,Rainfall (mm),Avg Min Temp (C),Avg Max Temp (C)
+2018-19,Kharif,851.5,25.3,32.9
+2018-19,Rabi,55.6,13.7,26.1
+2018-19,Summer,38.4,24.3,36.6
+2019-20,Kharif,1398.5,25.8,32.6
+2019-20,Rabi,139.5,13.9,24.4
+2019-20,Summer,144,22.6,33.1
+2020-21,Kharif,1513.9,25.4,31.8
+2020-21,Rabi,6.2,14.1,26.8
+2020-21,Summer,262.5,23.2,35.1
+2021-22,Kharif,1426.3,25.4,31.5
+2021-22,Rabi,100.5,13.7,25.4
+2021-22,Summer,73.3,23.8,34.9
+2022-23,Kharif,1085.2,25.2,32.6
+2022-23,Rabi,40.5,13.8,26
+2022-23,Summer,62.2,23.4,36.7
+2023-24,Kharif,1134.5,25.7,33.7
+2023-24,Rabi,56.1,13.6,25.4
+2023-24,Summer,59.9,24.5,37.7
+,,,,
+"District: Muzaffarpur, Bihar (26.12N, 85.37E) | Source: Open-Meteo Historical Weather API | 18 rows = 6 years x 3 seasons (Kharif Jun-Oct, Rabi Nov-Mar, Summer Apr-May).",,,,
